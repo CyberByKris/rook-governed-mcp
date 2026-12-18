@@ -1,0 +1,20 @@
+policyVersion: prototype-2026-07-10
+content_roots:
+  approved_documents:
+    - /isolated/project/tests/fixtures/content/approved
+write_roots:
+  audit:
+    - /isolated/project/runtime/audit
+  database:
+    - /isolated/project/runtime/database
+  indexes:
+    - /isolated/project/runtime/indexes
+denied_roots:
+  - /RookVault/restricted
+  - /RookVault/quarantine
+  - ~/.ssh
+  - ~/.aws
+  - ~/Library/Keychains
+  - /etc
+  - /var
+  - /private

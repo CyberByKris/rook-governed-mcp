@@ -1,0 +1,30 @@
+{
+  "policyVersion": "prototype-2026-07-10",
+  "contentRoots": {
+    "approvedDocuments": [
+      "${PROJECT_ROOT}/tests/fixtures/content/approved"
+    ],
+    "mediaTranscripts": [
+      "${PROJECT_ROOT}/tests/fixtures/media"
+    ]
+  },
+  "writeRoots": {
+    "audit": "${PROJECT_ROOT}/runtime/audit",
+    "database": "${PROJECT_ROOT}/runtime/database",
+    "indexes": "${PROJECT_ROOT}/runtime/indexes",
+    "temp": "${PROJECT_ROOT}/runtime/temp"
+  },
+  "metadata": {
+    "collectionsPath": "${PROJECT_ROOT}/tests/fixtures/collections.json",
+    "documentsPath": "${PROJECT_ROOT}/tests/fixtures/documents.json",
+    "mediaPath": "${PROJECT_ROOT}/tests/fixtures/media.json",
+    "personasPath": "${PROJECT_ROOT}/tests/fixtures/personas.json"
+  },
+  "limits": {
+    "maxQueryLength": 120,
+    "maxResults": 5,
+    "maxReadCharacters": 8000,
+    "maxSummaryDocuments": 3,
+    "maxSummaryCharacters": 1200
+  }
+}

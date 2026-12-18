@@ -1,0 +1,35 @@
+{
+  "collection": {
+    "collection_id": "music-archive",
+    "display_name": "Synology Music Archive",
+    "classification": "test",
+    "source_mode": "fixture",
+    "approved_root": "${PROJECT_ROOT}/tests/fixtures/music-root",
+    "read_only": true
+  },
+  "allowed_file_types": {
+    "documents_and_lyrics": [".txt", ".md", ".rtf", ".doc", ".docx", ".pdf", ".pages"],
+    "audio_metadata_only": [".mp3", ".wav", ".aiff", ".aif", ".m4a", ".flac", ".mid", ".midi"],
+    "graphics_metadata_only": [".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff", ".gif", ".svg"],
+    "video_metadata_only": [".mp4", ".mov", ".m4v", ".mpeg", ".mpg"]
+  },
+  "exclusions": {
+    "prune_names": ["Duplicate Review", ".Spotlight-V100", ".fseventsd", ".DocumentRevisions-V100", ".Trashes", ".TemporaryItems", "#recycle", ".DS_Store"],
+    "prune_extensions": [".app", ".pkg", ".bundle"],
+    "skip_hidden_dotfiles_by_default": true,
+    "skip_broken_symlinks": true
+  },
+  "limits": {
+    "max_document_extract_bytes": 4096,
+    "max_extracted_text_bytes": 2048,
+    "max_binary_metadata_bytes": 4096,
+    "max_results": 10,
+    "max_read_characters": 2000
+  },
+  "symlinks": {
+    "follow_symlinks": false,
+    "allow_symlink_metadata_inside_root": true,
+    "reject_targets_outside_approved_root": true,
+    "skip_broken_symlinks": true
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "collection": {
+    "collection_id": "music-archive",
+    "display_name": "Synology Music Archive",
+    "classification": "internal",
+    "source_type": "filesystem",
+    "source_mode": "real",
+    "approved_root": "/Volumes/Disk 2 Shared Folder/FROM OWC MEDIA CONTENT/Music",
+    "read_only": true,
+    "expected_top_level_categories": [
+      "Songs",
+      "Lyrics",
+      "Graphics",
+      "Videos",
+      "Masters",
+      "Released",
+      "Archive"
+    ]
+  },
+  "allowed_file_types": {
+    "documents_and_lyrics": [
+      ".txt",
+      ".md",
+      ".rtf",
+      ".doc",
+      ".docx",
+      ".pdf",
+      ".pages"
+    ],
+    "audio_metadata_only": [
+      ".mp3",
+      ".wav",
+      ".aiff",
+      ".aif",
+      ".m4a",
+      ".flac",
+      ".mid",
+      ".midi"
+    ],
+    "graphics_metadata_only": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".webp",
+      ".tif",
+      ".tiff",
+      ".gif",
+      ".svg"
+    ],
+    "video_metadata_only": [
+      ".mp4",
+      ".mov",
+      ".m4v",
+      ".mpeg",
+      ".mpg"
+    ]
+  },
+  "exclusions": {
+    "prune_names": [
+      "Duplicate Review",
+      ".Spotlight-V100",
+      ".fseventsd",
+      ".DocumentRevisions-V100",
+      ".Trashes",
+      ".TemporaryItems",
+      "#recycle",
+      ".DS_Store"
+    ],
+    "prune_extensions": [
+      ".app",
+      ".pkg",
+      ".bundle"
+    ],
+    "skip_hidden_dotfiles_by_default": true,
+    "skip_broken_symlinks": true
+  },
+  "limits": {
+    "max_document_extract_bytes": 52428800,
+    "max_extracted_text_bytes": 2097152,
+    "max_binary_metadata_bytes": 2147483648,
+    "max_results": 25,
+    "max_read_characters": 50000,
+    "sha256_policy": "documents_only_when_needed"
+  },
+  "symlinks": {
+    "follow_symlinks": false,
+    "allow_symlink_metadata_inside_root": true,
+    "reject_targets_outside_approved_root": true,
+    "skip_broken_symlinks": true
+  },
+  "citations": {
+    "scheme": "rook://music/<logical-id>",
+    "required_result_fields": [
+      "collection_name",
+      "citation_uri",
+      "relative_path",
+      "file_name",
+      "modified_time",
+      "absolute_path"
+    ]
+  },
+  "metadata_schema": {
+    "required_fields": [
+      "collection_id",
+      "logical_id",
+      "file_name",
+      "relative_path",
+      "absolute_path",
+      "parent_folder",
+      "category",
+      "extension",
+      "media_type",
+      "logical_size_bytes",
+      "modified_time",
+      "created_time",
+      "title",
+      "normalized_song_title",
+      "version_marker",
+      "read_status",
+      "extraction_status",
+      "citation_uri"
+    ],
+    "conditional_fields": [
+      "sha256",
+      "mime_type",
+      "inode_or_file_id",
+      "source_device",
+      "indexed_at",
+      "last_seen_at",
+      "missing_since",
+      "skip_reason",
+      "extracted_text_path",
+      "grouping_confidence"
+    ]
+  },
+  "tools": {
+    "list_music_collections": {
+      "mode": "read_only",
+      "description": "List configured music collections allowed for the active persona."
+    },
+    "search_music_archive": {
+      "mode": "read_only",
+      "search_fields": [
+        "file_name",
+        "normalized_song_title",
+        "relative_path",
+        "extracted_text"
+      ],
+      "category_filters": [
+        "Songs",
+        "Lyrics",
+        "Graphics",
+        "Videos",
+        "Masters",
+        "Released",
+        "Archive"
+      ]
+    },
+    "read_music_document": {
+      "mode": "read_only",
+      "allowed_classes": [
+        "documents_and_lyrics"
+      ],
+      "enforce_size_limits": true,
+      "never_read_binary_as_text": true
+    },
+    "get_music_asset": {
+      "mode": "read_only",
+      "return_metadata_and_file_reference_only": true,
+      "copy_embed_or_modify_asset": false
+    },
+    "list_song_assets": {
+      "mode": "read_only",
+      "group_by": "normalized_song_title",
+      "label_filename_based_groups_as_inferred": true
+    }
+  },
+  "incremental_refresh": {
+    "default_dry_run": true,
+    "add_new_files": true,
+    "update_changed_files": true,
+    "mark_missing_without_delete": true,
+    "avoid_full_rebuild_when_incremental_possible": true,
+    "audit_each_item": true,
+    "change_detection_fields": [
+      "relative_path",
+      "logical_size_bytes",
+      "modified_time"
+    ]
+  },
+  "output_locations": {
+    "base": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive",
+    "database": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/database/music-archive.sqlite",
+    "indexes": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/indexes",
+    "extracted_text": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/extracted-text",
+    "manifests": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/manifests",
+    "audit": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/audit",
+    "temp": "/Volumes/ExampleExternalVolume/rook-knowledge-mcp/music-archive/temp"
+  },
+  "phase_2_status": {
+    "design_only": true,
+    "real_music_content_scanned": false,
+    "implementation_started": false,
+    "live_rookslm_integration_started": false
+  }
+}

@@ -1,0 +1,13 @@
+collections:
+  - id: synthetic-security
+    title: Synthetic Security Notes
+    classification: test
+  - id: synthetic-architecture
+    title: Synthetic Architecture Notes
+    classification: test
+  - id: synthetic-creative
+    title: Synthetic Creative Notes
+    classification: test
+  - id: synthetic-shared
+    title: Synthetic Shared Notes
+    classification: test

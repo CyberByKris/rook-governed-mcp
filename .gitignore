@@ -1,0 +1,48 @@
+node_modules/
+.runtime/
+runtime/
+BACKUPS/
+.DS_Store
+**/.DS_Store
+*.log
+coverage/
+dist/
+.env
+.env.*
+!.env.example
+
+# Temporary and generated files
+.tmp/
+tmp/
+temp/
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.bak-*
+*.backup
+*.backup-*
+*.swp
+*.swo
+*.cache
+.cache/
+.npm/
+
+# Editor metadata
+.idea/
+.vscode/
+
+# Credentials and private key material
+.cloudflared/
+*credentials*.json
+*token*.json
+*.keychain
+*.keychain-db
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Machine-specific production configuration
+config/*.production.json
+config/production-*.json

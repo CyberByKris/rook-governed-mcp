@@ -1,0 +1,5 @@
+This is synthetic architecture content.
+
+The isolated prototype keeps runtime writes in the project runtime directory. It does not bind to a network port. It does not integrate with production Rook UI, production indexes, or production services.
+
+The architecture note includes the keyword boundary for search verification.

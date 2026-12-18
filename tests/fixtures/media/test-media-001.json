@@ -1,0 +1,15 @@
+{
+  "mediaId": "test-media-001",
+  "title": "Synthetic MCP Test Recording",
+  "classification": "test",
+  "sourceType": "audio",
+  "durationSeconds": 180,
+  "segments": [
+    {
+      "segmentId": "segment-001",
+      "startSeconds": 10.5,
+      "endSeconds": 24.2,
+      "text": "Synthetic transcript content for MCP media-search testing."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "personas": [
+    {
+      "id": "cybersecurity-strategist",
+      "allowedCollections": ["synthetic-security", "synthetic-shared"],
+      "allowedClassifications": ["test"]
+    },
+    {
+      "id": "ai-systems-architect",
+      "allowedCollections": ["synthetic-architecture", "synthetic-shared"],
+      "allowedClassifications": ["test"]
+    },
+    {
+      "id": "creative-collaborator",
+      "allowedCollections": ["synthetic-creative", "synthetic-shared"],
+      "allowedClassifications": ["test"]
+    },
+    {
+      "id": "kris-voice-editor",
+      "allowedCollections": ["synthetic-creative", "synthetic-shared"],
+      "allowedClassifications": ["test"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "synthetic-security",
+    "title": "Synthetic Security Notes",
+    "description": "Synthetic cybersecurity planning content for MCP tests.",
+    "classification": "test"
+  },
+  {
+    "id": "synthetic-architecture",
+    "title": "Synthetic Architecture Notes",
+    "description": "Synthetic AI systems architecture content for MCP tests.",
+    "classification": "test"
+  },
+  {
+    "id": "synthetic-creative",
+    "title": "Synthetic Creative Notes",
+    "description": "Synthetic creative editing content for MCP tests.",
+    "classification": "test"
+  },
+  {
+    "id": "synthetic-shared",
+    "title": "Synthetic Shared Notes",
+    "description": "Synthetic shared content available to all approved personas.",
+    "classification": "test"
+  },
+  {
+    "id": "synthetic-restricted",
+    "title": "Synthetic Restricted Notes",
+    "description": "Synthetic restricted metadata used for fail-closed tests.",
+    "classification": "restricted"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "legacyMetadataSnapshot": "runtime/production-metadata-snapshot/current/slm_faiss_meta.json",
+  "rootMappings": [],
+  "defaultRootPolicy": "deny",
+  "contentAccessEnabled": false,
+  "returnRawPaths": false,
+  "allowUnavailableRecords": false
+}

@@ -1,0 +1,5 @@
+This is synthetic MCP test content.
+
+The local MCP server must use stdio transport only. It must reject raw filesystem paths and accept logical Rook URIs only. Audit logging records allow and deny decisions without recording full private content.
+
+The security note includes the keyword containment for search-local-content verification.

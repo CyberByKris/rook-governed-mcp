@@ -1,0 +1,14 @@
+{
+  "personas": [
+    {
+      "id": "music-curator",
+      "allowedCollections": ["music-archive"],
+      "allowedClassifications": ["test"]
+    },
+    {
+      "id": "music-denied",
+      "allowedCollections": [],
+      "allowedClassifications": ["test"]
+    }
+  ]
+}

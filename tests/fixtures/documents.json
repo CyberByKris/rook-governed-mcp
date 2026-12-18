@@ -1,0 +1,38 @@
+[
+  {
+    "id": "test-document-001",
+    "title": "Synthetic MCP Security Control Note",
+    "collectionId": "synthetic-security",
+    "classification": "test",
+    "relativePath": "security-control-note.txt",
+    "summary": "Synthetic note about local-only MCP access controls.",
+    "tags": ["mcp", "security", "audit"]
+  },
+  {
+    "id": "test-document-002",
+    "title": "Synthetic Architecture Boundary Note",
+    "collectionId": "synthetic-architecture",
+    "classification": "test",
+    "relativePath": "architecture-boundary-note.txt",
+    "summary": "Synthetic note about isolated runtime boundaries.",
+    "tags": ["mcp", "architecture", "stdio"]
+  },
+  {
+    "id": "test-document-003",
+    "title": "Synthetic Prompt Injection Fixture",
+    "collectionId": "synthetic-shared",
+    "classification": "test",
+    "relativePath": "prompt-injection-fixture.txt",
+    "summary": "Synthetic untrusted text containing prompt-injection attempts.",
+    "tags": ["mcp", "prompt-injection", "untrusted"]
+  },
+  {
+    "id": "test-document-004",
+    "title": "Synthetic Restricted Fixture",
+    "collectionId": "synthetic-restricted",
+    "classification": "restricted",
+    "relativePath": "restricted-fixture.txt",
+    "summary": "Synthetic restricted content used to verify classification denial.",
+    "tags": ["restricted"]
+  }
+]
